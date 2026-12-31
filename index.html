@@ -156,16 +156,19 @@ footer { text-align: center; padding: 25px; border-top: 1px solid rgba(255,255,2
 
 <script>
 const ipServer = "185.156.53.132:26028";
+const domeniuGT = "gametracker" + ".com";
+const caleGT = "/server_info/" + ipServer;
+
 const gtContainer = document.getElementById("gt-container");
 const gtLink = document.createElement("a");
-gtLink.href = "https://www." + "https://gametracker.com" + ipServer + "/";
+gtLink.href = "https://www." + domeniuGT + caleGT + "/";
 gtLink.target = "_blank";
 
 const gtImg = document.createElement("img");
-gtImg.src = "https://cache." + "https://gametracker.com" + ipServer + "/b_560_95_1.png";
+gtImg.src = "https://cache." + domeniuGT + caleGT + "/b_560_95_1.png";
 gtImg.width = 560;
 gtImg.height = 95;
-gtImg.alt = "CS.CONSTANTA.RO GameTracker";
+gtImg.alt = "CS.CONSTANTA.RO Banner";
 
 gtLink.appendChild(gtImg);
 gtContainer.appendChild(gtLink);
