@@ -160,14 +160,5 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
 <button id="music-btn" onclick="var a=document.getElementById('bg-audio');if(a.paused){a.play();this.innerHTML='&#127925; Muzică: ON';this.style.color='#4ade80';this.style.borderColor='#4ade80';}else{a.pause();this.innerHTML='&#127925; Muzică: OFF';this.style.color='#facc15';this.style.borderColor='#facc15';}">&#127925; Muzică: OFF</button>
 <audio id="bg-audio" src="muzica.mp3" loop preload="auto"></audio>
 <script>document.addEventListener('click',function f(e){var a=document.getElementById('bg-audio'),b=document.getElementById('music-btn');if(e.target.id!=='music-btn'&&a.paused){a.play();b.innerHTML='&#127925; Muzică: ON';b.style.color='#4ade80';b.style.borderColor='#4ade80';}document.removeEventListener('click',f);});</script>
-<script>
-var c=document.createElement('canvas');c.width=64;c.height=64;var x=c.getContext('2d');
-x.fillStyle='#0a0c10';x.beginPath();x.arc(32,32,31,0,7);x.fill();
-x.strokeStyle='#facc15';x.lineWidth=4;x.stroke();
-x.fillStyle='#f97316';
-x.beginPath();x.arc(35,17,5.5,0,7);x.fill();
-x.beginPath();x.moveTo(21,54);x.lineTo(25,35);x.lineTo(14,29);x.lineTo(16,25);x.lineTo(28,27);x.lineTo(35,23);x.lineTo(44,29);x.lineTo(54,26);x.lineTo(55,29);x.lineTo(43,34);x.lineTo(40,42);x.lineTo(46,54);x.lineTo(40,54);x.lineTo(34,43);x.lineTo(28,54);x.closePath();x.fill();
-document.getElementById('cs-icon').href=c.toDataURL();
-</script>
 </body>
 </html>
