@@ -52,6 +52,7 @@ h1 .t-text{background:linear-gradient(90deg,var(--gold),var(--t-orange));-webkit
 .btn-fb{background:#1877F2;color:#fff}
 .btn-tt{background:#0f0f0f;color:#fff;border:1px solid #00f2ea;box-shadow:-2px 0 0 #00f2ea,2px 0 0 #ff0050}
 footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1px solid rgba(255,255,255,0.08);color:#94a3b8;font-size:0.9rem}
+#valve-badge{position:fixed;bottom:70px;right:20px;z-index:998;border:2px solid rgba(255,255,255,0.45);background:rgba(10,12,16,0.85);padding:3px 10px;font-family:'Arial Black',Impact,sans-serif;font-weight:900;font-size:0.95rem;letter-spacing:2px;color:rgba(255,255,255,0.75);user-select:none;box-shadow:0 4px 12px rgba(0,0,0,0.8)}
 #music-btn{position:fixed;bottom:20px;right:20px;z-index:999;background:rgba(10,12,16,0.95);color:#facc15;border:1px solid #facc15;padding:10px 18px;border-radius:50px;font-weight:800;font-size:0.85rem;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,0.85);text-transform:uppercase}
 @media (max-width:600px){.nav-links{display:none}}
 </style>
@@ -104,6 +105,12 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
     </div>
     <div class="card card-green" id="comenzi">
       <h2>Comenzi Utile Chat</h2>
+      <ul>
+        <li><span class="tag-green">/rank</span> Vezi poziția și statisticile tale pe server.</li>
+        <li><span class="tag-green">/top15</span> Afișează cei mai buni 15 jucători.</li>
+        <li><span class="tag-green">/rs</span> Resetează scorul (kill-uri și death-uri la 0).</li>
+        <li><span class="tag-green">/vips</span> Vezi cine are VIP activ online.</li>
+        <li><span class="tag-green">/rtv</span> Votează schimbarea hărții curente.</li>
       </ul>
     </div>
   </div>
@@ -112,16 +119,3 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
     <p style="color:#cbd5e1;margin-top:8px;">Cereri Admin, Cereri Unban, concursuri, clipuri și anunțuri oficiale.</p>
     <div class="social-row">
       <a href="#" onclick="window.open('https://'+'discord'+'.gg/dNnrtdHk4','_blank');return false;" class="btn btn-discord">&#128172; Discord</a>
-      <a href="#" class="btn btn-yt">&#9654; YouTube</a>
-      <a href="#" onclick="window.open('https://www.'+'facebook'+'.com/profile.php?id=61598140086653','_blank');return false;" class="btn btn-fb">&#128077; Facebook</a>
-      <a href="#" onclick="window.open('https://www.'+'tiktok'+'.com/@masu.cs.constanta?_r=1&_t=ZG-9CgzVTiQym1','_blank');return false;" class="btn btn-tt">&#127925; TikTok</a>
-    </div>
-  </div>
-</div>
-<footer>&copy; 2026 <span style="color:#38bdf8;">CS.</span>CONSTANTA<span style="color:#f97316;">.RO</span> &bull; Toate drepturile rezervate.</footer>
-<div style="position:fixed;bottom:70px;right:20px;z-index:998;border:2px solid rgba(255,255,255,0.45);background:rgba(10,12,16,0.85);padding:3px 10px;font-family:'Arial Black',Impact,sans-serif;font-weight:900;font-size:0.95rem;letter-spacing:2px;color:rgba(255,255,255,0.75);user-select:none;box-shadow:0 4px 12px rgba(0,0,0,0.8);">VALV<span style="font-size:0.75rem;vertical-align:top;">E</span></div>
-  <button id="music-btn" onclick="var a=document.getElementById('bg-audio');if(a.paused){a.play();this.innerHTML='&#127925; Muzică: ON';this.style.color='#4ade80';this.style.borderColor='#4ade80';}else{a.pause();this.innerHTML='&#127925; Muzică: OFF';this.style.color='#facc15';this.style.borderColor='#facc15';}">&#127925; Muzică: OFF</button>
-<audio id="bg-audio" src="muzica.mp3" loop preload="auto"></audio>
-<script>document.addEventListener('click',function f(e){var a=document.getElementById('bg-audio'),b=document.getElementById('music-btn');if(e.target.id!=='music-btn'&&a.paused){a.play();b.innerHTML='&#127925; Muzică: ON';b.style.color='#4ade80';b.style.borderColor='#4ade80';}document.removeEventListener('click',f);});</script>
-</body>
-</html>
