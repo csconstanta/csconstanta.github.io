@@ -3,82 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>CS.CONSTANTA.RO | CS 1.6 CT vs T Arena</title>
+<title>CS.CONSTANTA.RO | Counter-Strike 1.6 Community</title>
 <style>
 :root {
-  --ct-blue: #38bdf8;
-  --ct-glow: rgba(56, 189, 248, 0.35);
-  --t-orange: #f97316;
-  --t-glow: rgba(249, 115, 22, 0.35);
-  --c4-red: #ff2a2a;
-  --bg: #080a0f;
-  --panel: #0f131c;
+  --gold: #facc15;
+  --orange: #f97316;
+  --bg-dark: #07080a;
+  --panel-glass: rgba(10, 12, 16, 0.84);
 }
 * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
 body {
-  background-color: var(--bg);
+  background-color: var(--bg-dark);
   background-image:
-    radial-gradient(circle at 15% 20%, rgba(56, 189, 248, 0.14) 0%, transparent 45%),
-    radial-gradient(circle at 85% 20%, rgba(249, 115, 22, 0.14) 0%, transparent 45%),
-    linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
-  background-size: 100% 100%, 100% 100%, 35px 35px, 35px 35px;
-  color: #e2e8f0;
+    linear-gradient(rgba(7, 8, 10, 0.65), rgba(7, 8, 10, 0.88)),
+    url('fundal.png');
+  background-size: cover;
+  background-position: center top;
+  background-attachment: fixed;
+  color: #f1f5f9;
   line-height: 1.6;
 }
 nav {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(8, 10, 15, 0.92);
+  background: rgba(7, 8, 10, 0.9);
   backdrop-filter: blur(10px);
-  border-bottom: 2px solid transparent;
-  border-image: linear-gradient(90deg, var(--ct-blue), var(--t-orange)) 1;
+  border-bottom: 2px solid var(--gold);
   padding: 15px 30px;
   display: flex; justify-content: space-between; align-items: center;
 }
-.logo { font-weight: 900; font-size: 1.35rem; color: #fff; text-decoration: none; letter-spacing: 1.5px; }
-.logo .ct { color: var(--ct-blue); }
-.logo .t { color: var(--t-orange); }
+.logo { font-weight: 900; font-size: 1.4rem; color: #fff; text-decoration: none; letter-spacing: 1.5px; }
+.logo span { color: var(--gold); }
 .nav-links { display: flex; gap: 22px; list-style: none; }
-.nav-links a { color: #cbd5e1; text-decoration: none; font-weight: 700; font-size: 0.88rem; text-transform: uppercase; letter-spacing: 1px; transition: 0.2s; }
-.nav-links a:hover { color: var(--ct-blue); }
+.nav-links a { color: #e2e8f0; text-decoration: none; font-weight: 700; font-size: 0.9rem; text-transform: uppercase; transition: 0.2s; }
+.nav-links a:hover { color: var(--gold); }
 
-header { padding: 55px 20px 40px; text-align: center; }
-.factions-bar {
-  display: inline-flex; align-items: center; gap: 14px;
-  background: rgba(15, 19, 28, 0.9); border: 1px solid rgba(255,255,255,0.1);
-  padding: 6px 18px; border-radius: 50px; font-weight: 800; font-size: 0.85rem;
-  letter-spacing: 1.5px; margin-bottom: 18px;
+header { padding: 65px 20px 45px; text-align: center; }
+.badge {
+  display: inline-block; background: rgba(250, 204, 21, 0.15);
+  border: 1px solid var(--gold); color: var(--gold);
+  padding: 5px 16px; border-radius: 50px; font-weight: 800;
+  font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 16px;
 }
-.badge-ct { color: var(--ct-blue); }
-.badge-vs { color: #64748b; }
-.badge-t { color: var(--t-orange); }
-
 h1 {
-  font-size: clamp(2.3rem, 5vw, 3.8rem); font-weight: 900; color: #fff;
-  letter-spacing: 3px; text-transform: uppercase; margin-bottom: 10px;
-  text-shadow: -2px 0 15px var(--ct-glow), 2px 0 15px var(--t-glow);
+  font-size: clamp(2.4rem, 5vw, 4rem); font-weight: 900; color: #fff;
+  letter-spacing: 3px; text-transform: uppercase;
+  text-shadow: 0 4px 20px rgba(0,0,0,0.95); margin-bottom: 10px;
 }
-.subtitle { color: #94a3b8; font-size: 1.1rem; max-width: 620px; margin: 0 auto 30px; }
+h1 span { color: var(--gold); }
+.subtitle { color: #e2e8f0; font-size: 1.15rem; max-width: 620px; margin: 0 auto 30px; text-shadow: 0 2px 10px #000; }
 
-/* Panou C4 Tactical */
-.c4-panel {
-  background: var(--panel);
-  border: 1px solid rgba(255,255,255,0.12);
-  border-top: 3px solid var(--ct-blue);
-  border-bottom: 3px solid var(--t-orange);
+.panel {
+  background: var(--panel-glass);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(250, 204, 21, 0.4);
   border-radius: 14px; padding: 28px; max-width: 630px; margin: 0 auto;
-  box-shadow: 0 20px 45px rgba(0,0,0,0.75);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.85);
 }
-.c4-header {
-  display: flex; justify-content: space-between; font-family: 'Courier New', monospace;
-  font-size: 0.8rem; color: #64748b; margin-bottom: 10px; text-transform: uppercase;
-}
-.c4-screen {
-  background: #05070a; border: 2px solid #1e293b; border-radius: 8px;
-  padding: 15px; font-family: 'Courier New', monospace; font-size: 1.55rem;
-  font-weight: 900; color: var(--c4-red); letter-spacing: 2px;
-  text-shadow: 0 0 12px rgba(255, 42, 42, 0.65);
-  margin-bottom: 18px;
+.ip-box {
+  background: rgba(0, 0, 0, 0.78); border: 1px solid rgba(250, 204, 21, 0.45);
+  border-radius: 8px; padding: 14px; font-family: 'Courier New', monospace;
+  font-size: 1.5rem; font-weight: 900; color: var(--gold);
+  letter-spacing: 2px; margin-bottom: 18px;
 }
 .btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
 .btn {
@@ -86,54 +71,47 @@ h1 {
   font-weight: 800; text-transform: uppercase; letter-spacing: 1px;
   cursor: pointer; text-decoration: none; transition: 0.2s;
 }
-.btn-t { background: linear-gradient(135deg, #f97316, #dc2626); color: #fff; box-shadow: 0 4px 15px var(--t-glow); }
-.btn-t:hover { transform: translateY(-2px); filter: brightness(1.1); }
-.btn-ct { background: linear-gradient(135deg, #0284c7, #2563eb); color: #fff; box-shadow: 0 4px 15px var(--ct-glow); }
-.btn-ct:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.btn-gold { background: linear-gradient(135deg, #facc15, #f97316); color: #000; }
+.btn-gold:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(250, 204, 21, 0.45); }
+.btn-dark { background: #1e293b; color: #fff; border: 1px solid #475569; }
+.btn-dark:hover { transform: translateY(-2px); border-color: var(--gold); color: var(--gold); }
 
 .gt-wrap { margin-top: 22px; min-height: 95px; display: flex; justify-content: center; align-items: center; }
-.gt-wrap img { max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #1e293b; }
+.gt-wrap img { max-width: 100%; height: auto; border-radius: 6px; border: 1px solid #334155; }
 
 .container { max-width: 1080px; margin: 30px auto; padding: 0 20px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-bottom: 45px; }
 .card {
-  background: var(--panel); border: 1px solid rgba(255,255,255,0.08);
+  background: var(--panel-glass);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255,255,255,0.1);
+  border-top: 3px solid var(--gold);
   border-radius: 12px; padding: 26px; transition: 0.25s;
 }
-.card.ct-card { border-top: 3px solid var(--ct-blue); }
-.card.t-card { border-top: 3px solid var(--t-orange); }
-.card.mid-card { border-top: 3px solid #a855f7; }
-.card:hover { transform: translateY(-4px); box-shadow: 0 10px 25px rgba(0,0,0,0.5); }
-
-.card h2 { font-size: 1.2rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.07); }
-.ct-card h2 { color: var(--ct-blue); }
-.t-card h2 { color: var(--t-orange); }
-.mid-card h2 { color: #c084fc; }
-
+.card:hover { transform: translateY(-4px); border-color: var(--gold); }
+.card h2 { color: var(--gold); font-size: 1.2rem; text-transform: uppercase; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.08); }
 .card ul { list-style: none; }
-.card ul li { padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.05); color: #cbd5e1; font-size: 0.98rem; }
+.card ul li { padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.06); color: #e2e8f0; }
 .card ul li:last-child { border-bottom: none; }
-
-.tag-ct { background: rgba(56, 189, 248, 0.15); color: var(--ct-blue); padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 0.82rem; margin-right: 6px; }
-.tag-t { background: rgba(249, 115, 22, 0.15); color: var(--t-orange); padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 0.82rem; margin-right: 6px; }
-.tag-mid { background: rgba(168, 85, 247, 0.15); color: #c084fc; padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 0.82rem; margin-right: 6px; }
+.tag { background: rgba(250, 204, 21, 0.18); color: var(--gold); padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 0.82rem; margin-right: 6px; }
 
 .discord-box {
-  background: linear-gradient(90deg, rgba(56, 189, 248, 0.12), rgba(249, 115, 22, 0.12));
-  border: 1px solid rgba(255,255,255,0.12); border-radius: 14px;
+  background: var(--panel-glass);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(88, 101, 242, 0.5); border-radius: 14px;
   padding: 36px 20px; text-align: center; margin-bottom: 40px;
 }
 .btn-discord { background: #5865F2; color: #fff; display: inline-block; margin-top: 16px; }
 .btn-discord:hover { background: #4752c4; transform: translateY(-2px); }
 
-footer { text-align: center; padding: 24px; border-top: 1px solid rgba(255,255,255,0.08); color: #64748b; font-size: 0.9rem; }
+footer { text-align: center; padding: 24px; background: rgba(7, 8, 10, 0.92); border-top: 1px solid rgba(255,255,255,0.08); color: #94a3b8; font-size: 0.9rem; }
 @media (max-width: 600px) { .nav-links { display: none; } }
 </style>
 </head>
 <body>
 
 <nav>
-  <a href="#" class="logo"><span class="ct">CS.</span>CONSTANTA<span class="t">.RO</span></a>
+  <a href="#" class="logo">CS.<span>CONSTANTA</span>.RO</a>
   <ul class="nav-links">
     <li><a href="#regulament">Regulament</a></li>
     <li><a href="#vip">VIP &amp; Grade</a></li>
@@ -143,23 +121,15 @@ footer { text-align: center; padding: 24px; border-top: 1px solid rgba(255,255,2
 </nav>
 
 <header>
-  <div class="factions-bar">
-    <span class="badge-ct">COUNTER-TERRORISTS</span>
-    <span class="badge-vs">VS</span>
-    <span class="badge-t">TERRORISTS</span>
-  </div>
-  <h1>CS.CONSTANTA.RO</h1>
-  <p class="subtitle">Server Counter-Strike 1.6 Classic &bull; 1000 FPS, protecție anti-cheat activă și comunitate competitivă din România.</p>
+  <div class="badge">&#9679; COUNTER-STRIKE 1.6 ROMANIA &bull; 1000 FPS</div>
+  <h1>CS.<span>CONSTANTA</span>.RO</h1>
+  <p class="subtitle">Server Classic Old-School &bull; Protecție anti-cheat activă, fără lag și comunitate competitivă.</p>
 
-  <div class="c4-panel">
-    <div class="c4-header">
-      <span>CODE: 7355608 // BOMB SITE A</span>
-      <span style="color:#4ade80;">&#9679; ONLINE</span>
-    </div>
-    <div class="c4-screen" id="server-ip">185.156.53.132:26028</div>
+  <div class="panel">
+    <div class="ip-box" id="server-ip">185.156.53.132:26028</div>
     <div class="btns">
-      <button class="btn btn-t" onclick="copyIP()" id="copy-btn">Copiază IP</button>
-      <a href="steam://connect/185.156.53.132:26028" class="btn btn-ct">Conectare Steam</a>
+      <button class="btn btn-gold" onclick="copyIP()" id="copy-btn">Copiază IP</button>
+      <a href="steam://connect/185.156.53.132:26028" class="btn btn-dark">Conectare Steam</a>
     </div>
     <div class="gt-wrap" id="gt-container"></div>
   </div>
@@ -167,44 +137,44 @@ footer { text-align: center; padding: 24px; border-top: 1px solid rgba(255,255,2
 
 <div class="container">
   <div class="grid">
-    <div class="card ct-card" id="regulament">
+    <div class="card" id="regulament">
       <h2>Regulament Server</h2>
       <ul>
-        <li><span class="tag-ct">01</span> Orice tip de cod sau script ilegal duce la <strong>Ban Permanent</strong>.</li>
-        <li><span class="tag-ct">02</span> Păstrați un limbaj decent pe chat și microfon.</li>
-        <li><span class="tag-ct">03</span> Respectați obiectivele hărții (Plant C4 / Defuse).</li>
-        <li><span class="tag-ct">04</span> Reclama la alte servere este strict interzisă.</li>
+        <li><span class="tag">01</span> Orice tip de cod sau script ilegal duce la <strong>Ban Permanent</strong>.</li>
+        <li><span class="tag">02</span> Păstrați un limbaj decent pe chat și microfon.</li>
+        <li><span class="tag">03</span> Respectați obiectivele hărții (Plant C4 / Defuse).</li>
+        <li><span class="tag">04</span> Reclama la alte servere este strict interzisă.</li>
       </ul>
     </div>
 
-    <div class="card t-card" id="vip">
+    <div class="card" id="vip">
       <h2>Grade &amp; Beneficii VIP</h2>
       <ul>
-        <li><span class="tag-t">VIP GOLD</span> Armură + Helm gratis, set grenade, +15 HP pe kill.</li>
-        <li><span class="tag-t">SLOT</span> Intri oricând pe server chiar dacă este plin.</li>
-        <li><span class="tag-t">ADMIN</span> Recrutăm admini activi! Minim 15 ore jucate pe server.</li>
+        <li><span class="tag">VIP GOLD</span> Armură + Helm gratis, set grenade, +15 HP pe kill.</li>
+        <li><span class="tag">SLOT</span> Intri oricând pe server chiar dacă este plin.</li>
+        <li><span class="tag">ADMIN</span> Recrutăm admini activi! Minim 15 ore jucate pe server.</li>
       </ul>
     </div>
 
-    <div class="card mid-card" id="comenzi">
+    <div class="card" id="comenzi">
       <h2>Comenzi Utile Chat</h2>
       <ul>
-        <li><span class="tag-mid">/rank</span> Vezi poziția și statisticile tale pe server.</li>
-        <li><span class="tag-mid">/top15</span> Afișează cei mai buni 15 jucători.</li>
-        <li><span class="tag-mid">/rs</span> Resetează scorul (kill-uri și death-uri la 0).</li>
-        <li><span class="tag-mid">/vips</span> Vezi cine are VIP activ online.</li>
+        <li><span class="tag">/rank</span> Vezi poziția și statisticile tale pe server.</li>
+        <li><span class="tag">/top15</span> Afișează cei mai buni 15 jucători.</li>
+        <li><span class="tag">/rs</span> Resetează scorul (kill-uri și death-uri la 0).</li>
+        <li><span class="tag">/vips</span> Vezi cine are VIP activ online.</li>
       </ul>
     </div>
   </div>
 
   <div class="discord-box" id="discord">
-    <h2>Alătură-te Comunității pe Discord</h2>
-    <p style="color:#94a3b8; margin-top:8px;">Cereri Admin, Cereri Unban, concursuri și anunțuri pentru jucători.</p>
-    <a href="#" target="_blank" class="btn btn-discord">Intră pe Discord</a>
+    <h2>Intră pe Discord-ul Comunității</h2>
+    <p style="color:#cbd5e1; margin-top:8px;">Cereri Admin, Cereri Unban, concursuri și anunțuri pentru jucători.</p>
+    <a href="#" target="_blank" class="btn btn-discord">Alătură-te pe Discord</a>
   </div>
 </div>
 
-<footer>&copy; 2026 CS.CONSTANTA.RO &bull; Counter-Strike 1.6 Romania</footer>
+<footer>&copy; 2026 CS.CONSTANTA.RO &bull; Toate drepturile rezervate.</footer>
 
 <script>
 const ipServer = "185.156.53.132:26028";
@@ -223,3 +193,17 @@ gtImg.height = 95;
 gtImg.alt = "CS.CONSTANTA.RO Banner";
 
 gtLink.appendChild(gtImg);
+gtContainer.appendChild(gtLink);
+
+function copyIP() {
+  navigator.clipboard.writeText(ipServer).then(() => {
+    const btn = document.getElementById("copy-btn");
+    btn.innerText = "IP Copiat!";
+    btn.style.background = "#16a34a";
+    btn.style.color = "#fff";
+    setTimeout(() => { btn.innerText = "Copiază IP"; btn.style.background = ""; btn.style.color = ""; }, 2500);
+  });
+}
+</script>
+</body>
+</html>
