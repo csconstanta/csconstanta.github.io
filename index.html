@@ -61,7 +61,7 @@ h1 span { color: var(--primary); }
 .btn-orange:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(255,107,0,0.4); }
 .btn-blue { background: linear-gradient(135deg, #0284c7, #1d4ed8); color: #fff; }
 .btn-blue:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(2,132,199,0.4); }
-.gt-wrap { margin-top: 22px; }
+.gt-wrap { margin-top: 22px; min-height: 95px; display: flex; justify-content: center; align-items: center; }
 .gt-wrap img { max-width: 100%; height: auto; border-radius: 8px; border: 1px solid #1e293b; }
 .container { max-width: 1080px; margin: 30px auto; padding: 0 20px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; margin-bottom: 45px; }
@@ -109,9 +109,7 @@ footer { text-align: center; padding: 25px; border-top: 1px solid rgba(255,255,2
       <button class="btn btn-orange" onclick="copyIP()" id="copy-btn">Copiază IP</button>
       <a href="steam://connect/185.156.53.132:26028" class="btn btn-blue">Conectare Steam</a>
     </div>
-    <div class="gt-wrap">
-      <a href="https://gametracker.com" target="_blank"><img src="https://gametracker.com" border="0" width="560" height="95" alt="CS.CONSTANTA.RO GameTracker"/></a>
-    </div>
+    <div class="gt-wrap" id="gt-container"></div>
   </div>
 </header>
 
@@ -157,9 +155,23 @@ footer { text-align: center; padding: 25px; border-top: 1px solid rgba(255,255,2
 <footer>&copy; 2026 CS.CONSTANTA.RO &bull; Toate drepturile rezervate.</footer>
 
 <script>
+const ipServer = "185.156.53.132:26028";
+const gtContainer = document.getElementById("gt-container");
+const gtLink = document.createElement("a");
+gtLink.href = "https://www." + "https://gametracker.com" + ipServer + "/";
+gtLink.target = "_blank";
+
+const gtImg = document.createElement("img");
+gtImg.src = "https://cache." + "https://gametracker.com" + ipServer + "/b_560_95_1.png";
+gtImg.width = 560;
+gtImg.height = 95;
+gtImg.alt = "CS.CONSTANTA.RO GameTracker";
+
+gtLink.appendChild(gtImg);
+gtContainer.appendChild(gtLink);
+
 function copyIP() {
-  const ip = document.getElementById("server-ip").innerText;
-  navigator.clipboard.writeText(ip).then(() => {
+  navigator.clipboard.writeText(ipServer).then(() => {
     const btn = document.getElementById("copy-btn");
     btn.innerText = "IP Copiat!";
     btn.style.background = "#16a34a";
