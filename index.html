@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CS.CONSTANTA.RO | Counter-Strike 1.6 Community</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://w3.org' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2307080a' stroke='%2338bdf8' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='14' fill='none' stroke='%23facc15' stroke-width='3'/%3E%3Cline x1='32' y1='6' x2='32' y2='22' stroke='%23f97316' stroke-width='4'/%3E%3Cline x1='32' y1='42' x2='32' y2='58' stroke='%23f97316' stroke-width='4'/%3E%3Cline x1='6' y1='32' x2='22' y2='32' stroke='%23f97316' stroke-width='4'/%3E%3Cline x1='42' y1='32' x2='58' y2='32' stroke='%23f97316' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='3' fill='%234ade80'/%3E%3C/svg%3E">
+<link id="cs-icon" rel="icon">
 <style>
 :root{--ct-blue:#38bdf8;--t-orange:#f97316;--gold:#facc15;--hud-green:#4ade80;--bg-dark:#07080a;--panel-glass:rgba(10,12,16,0.80)}
 *{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif}
@@ -160,5 +160,14 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
 <button id="music-btn" onclick="var a=document.getElementById('bg-audio');if(a.paused){a.play();this.innerHTML='&#127925; Muzică: ON';this.style.color='#4ade80';this.style.borderColor='#4ade80';}else{a.pause();this.innerHTML='&#127925; Muzică: OFF';this.style.color='#facc15';this.style.borderColor='#facc15';}">&#127925; Muzică: OFF</button>
 <audio id="bg-audio" src="muzica.mp3" loop preload="auto"></audio>
 <script>document.addEventListener('click',function f(e){var a=document.getElementById('bg-audio'),b=document.getElementById('music-btn');if(e.target.id!=='music-btn'&&a.paused){a.play();b.innerHTML='&#127925; Muzică: ON';b.style.color='#4ade80';b.style.borderColor='#4ade80';}document.removeEventListener('click',f);});</script>
+<script>
+var c=document.createElement('canvas');c.width=64;c.height=64;var x=c.getContext('2d');
+x.fillStyle='#07080a';x.beginPath();x.arc(32,32,30,0,7);x.fill();
+x.strokeStyle='#38bdf8';x.lineWidth=4;x.stroke();
+x.strokeStyle='#facc15';x.lineWidth=3;x.beginPath();x.arc(32,32,14,0,7);x.stroke();
+x.strokeStyle='#f97316';x.lineWidth=4;x.beginPath();x.moveTo(32,6);x.lineTo(32,22);x.moveTo(32,42);x.lineTo(32,58);x.moveTo(6,32);x.lineTo(22,32);x.moveTo(42,32);x.lineTo(58,32);x.stroke();
+x.fillStyle='#4ade80';x.beginPath();x.arc(32,32,4,0,7);x.fill();
+document.getElementById('cs-icon').href=c.toDataURL();
+</script>
 </body>
 </html>
