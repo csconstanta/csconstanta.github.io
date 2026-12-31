@@ -162,11 +162,11 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
 <script>document.addEventListener('click',function f(e){var a=document.getElementById('bg-audio'),b=document.getElementById('music-btn');if(e.target.id!=='music-btn'&&a.paused){a.play();b.innerHTML='&#127925; Muzică: ON';b.style.color='#4ade80';b.style.borderColor='#4ade80';}document.removeEventListener('click',f);});</script>
 <script>
 var c=document.createElement('canvas');c.width=64;c.height=64;var x=c.getContext('2d');
-x.fillStyle='#07080a';x.beginPath();x.arc(32,32,30,0,7);x.fill();
-x.strokeStyle='#38bdf8';x.lineWidth=4;x.stroke();
-x.strokeStyle='#facc15';x.lineWidth=3;x.beginPath();x.arc(32,32,14,0,7);x.stroke();
-x.strokeStyle='#f97316';x.lineWidth=4;x.beginPath();x.moveTo(32,6);x.lineTo(32,22);x.moveTo(32,42);x.lineTo(32,58);x.moveTo(6,32);x.lineTo(22,32);x.moveTo(42,32);x.lineTo(58,32);x.stroke();
-x.fillStyle='#4ade80';x.beginPath();x.arc(32,32,4,0,7);x.fill();
+x.fillStyle='#0a0c10';x.beginPath();x.arc(32,32,31,0,7);x.fill();
+x.strokeStyle='#facc15';x.lineWidth=4;x.stroke();
+x.fillStyle='#f97316';
+x.beginPath();x.arc(35,17,5.5,0,7);x.fill();
+x.beginPath();x.moveTo(21,54);x.lineTo(25,35);x.lineTo(14,29);x.lineTo(16,25);x.lineTo(28,27);x.lineTo(35,23);x.lineTo(44,29);x.lineTo(54,26);x.lineTo(55,29);x.lineTo(43,34);x.lineTo(40,42);x.lineTo(46,54);x.lineTo(40,54);x.lineTo(34,43);x.lineTo(28,54);x.closePath();x.fill();
 document.getElementById('cs-icon').href=c.toDataURL();
 </script>
 </body>
