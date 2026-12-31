@@ -104,11 +104,6 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
     </div>
     <div class="card card-green" id="comenzi">
       <h2>Comenzi Utile Chat</h2>
-      <ul>
-        <li><span class="tag-green">/rank</span> Vezi poziția și statisticile tale pe server.</li>
-        <li><span class="tag-green">/top15</span> Afișează cei mai buni 15 jucători.</li>
-        <li><span class="tag-green">/rs</span> Resetează scorul (kill-uri și death-uri la 0).</li>
-        <li><span class="tag-green">/vips</span> Vezi cine are VIP activ online.</li>
       </ul>
     </div>
   </div>
@@ -122,3 +117,10 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
       <a href="#" onclick="window.open('https://www.'+'tiktok'+'.com/@masu.cs.constanta?_r=1&_t=ZG-9CgzVTiQym1','_blank');return false;" class="btn btn-tt">&#127925; TikTok</a>
     </div>
   </div>
+</div>
+<footer>&copy; 2026 <span style="color:#38bdf8;">CS.</span>CONSTANTA<span style="color:#f97316;">.RO</span> &bull; Toate drepturile rezervate.</footer>
+<button id="music-btn" onclick="var a=document.getElementById('bg-audio');if(a.paused){a.play();this.innerHTML='&#127925; Muzică: ON';this.style.color='#4ade80';this.style.borderColor='#4ade80';}else{a.pause();this.innerHTML='&#127925; Muzică: OFF';this.style.color='#facc15';this.style.borderColor='#facc15';}">&#127925; Muzică: OFF</button>
+<audio id="bg-audio" src="muzica.mp3" loop preload="auto"></audio>
+<script>document.addEventListener('click',function f(e){var a=document.getElementById('bg-audio'),b=document.getElementById('music-btn');if(e.target.id!=='music-btn'&&a.paused){a.play();b.innerHTML='&#127925; Muzică: ON';b.style.color='#4ade80';b.style.borderColor='#4ade80';}document.removeEventListener('click',f);});</script>
+</body>
+</html>
