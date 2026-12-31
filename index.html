@@ -119,4 +119,6 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
 <footer>&copy; 2026 <span style="color:#38bdf8;">CS.</span>CONSTANTA<span style="color:#f97316;">.RO</span> &bull; Toate drepturile rezervate.</footer>
 <button id="music-btn" onclick="var a=document.getElementById('bg-audio');if(a.paused){a.play();this.innerHTML='&#127925; Muzică: ON';this.style.color='#4ade80';this.style.borderColor='#4ade80';}else{a.pause();this.innerHTML='&#127925; Muzică: OFF';this.style.color='#facc15';this.style.borderColor='#facc15';}">&#127925; Muzică: OFF</button>
 <audio id="bg-audio" src="muzica.mp3" loop preload="auto"></audio>
-<script>
+<script>document.addEventListener('click',function f(e){var a=document.getElementById('bg-audio'),b=document.getElementById('music-btn');if(e.target.id!=='music-btn'&&a.paused){a.play();b.innerHTML='&#127925; Muzică: ON';b.style.color='#4ade80';b.style.borderColor='#4ade80';}document.removeEventListener('click',f);});</script>
+</body>
+</html>
