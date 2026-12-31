@@ -118,21 +118,30 @@ footer{text-align:center;padding:24px;background:rgba(7,8,10,0.92);border-top:1p
       </ul>
     </div>
   </div>
-  <div class="card card-blue" id="staff">
-      <h2>Staff &amp; Echipa Serverului</h2>
-      <ul>
-        <li><span class="tag-blue">FONDATOR</span> <strong>MaSu</strong> &mdash; Fondator &amp; Tehnic Server.</li>
-        <li><span class="tag-blue">OWNER</span> Post disponibil &mdash; Cereri deschise pe Discord.</li>
-        <li><span class="tag-blue">ADMIN</span> Recrutăm admini activi (minim 15 ore jucate).</li>
-      </ul>
+  /div>
+  <div style="display:flex;gap:22px;flex-wrap:wrap;align-items:stretch;margin-bottom:45px;">
+    <div style="flex:1;min-width:290px;display:flex;flex-direction:column;gap:22px;">
+      <div class="card card-blue" id="staff" style="flex:1;">
+        <h2>Staff &amp; Echipa Serverului</h2>
+        <ul>
+          <li><span class="tag-blue">FONDATOR</span> <strong>MaSu</strong> &mdash; Fondator &amp; Tehnic Server.</li>
+          <li><span class="tag-blue">OWNER</span> Post disponibil &mdash; Cereri deschise pe Discord.</li>
+          <li><span class="tag-blue">ADMIN</span> Recrutăm admini activi (minim 15 ore jucate).</li>
+        </ul>
+      </div>
+      <div class="card card-gold" id="harti" style="flex:1;">
+        <h2>Hărți Populare (Maps)</h2>
+        <ul>
+          <li><span class="tag-gold">CLASICE</span> de_dust2, de_inferno, de_nuke, de_train</li>
+          <li><span class="tag-gold">FUN / AWP</span> fy_snow, awp_india, aim_map</li>
+          <li><span class="tag-gold">VOTARE</span> Folosește <strong>/rtv</strong> sau <strong>nominate</strong> în chat.</li>
+        </ul>
+      </div>
     </div>
-    <div class="card card-gold" id="harti">
-      <h2>Hărți Populare (Maps)</h2>
-      <ul>
-        <li><span class="tag-gold">CLASICE</span> de_dust2, de_inferno, de_nuke, de_train</li>
-        <li><span class="tag-gold">FUN / AWP</span> fy_snow, awp_india, aim_map</li>
-        <li><span class="tag-gold">VOTARE</span> Folosește <strong>/rtv</strong> sau <strong>nominate</strong> în chat.</li>
-      </ul>
+    <div class="card card-green" id="live-stats" style="width:295px;max-width:100%;margin:0 auto;text-align:center;">
+      <h2>Statistici Live</h2>
+      <div id="gt-widget-box" style="display:flex;justify-content:center;margin-top:8px;"></div>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" style="display:none;" onload="if(!this.dataset.ok){this.dataset.ok=1;var f=document.createElement('iframe');var d='gametracker'+'.com';f.src='https://cache.'+d+'/components/html0/?host=185.156.53.132:26028&bgColor=0a0c10&fontColor=e2e8f0&titleBgColor=111827&titleColor=38bdf8&borderColor=1e293b&linkColor=facc15&borderLinkColor=0a0c10&showMap=1&currentPlayersHeight=100&showCurrPlayers=1&topPlayersHeight=100&showTopPlayers=1&showBlogs=0&width=240';f.frameBorder='0';f.scrolling='no';f.width='240';f.height='536';f.style.borderRadius='8px';document.getElementById('gt-widget-box').appendChild(f);}">
     </div>
   </div>
   <div class="discord-box" id="discord">
