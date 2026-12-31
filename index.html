@@ -108,7 +108,6 @@ h1 .t-text {
 .card ul li { padding: 9px 0; border-bottom: 1px solid rgba(255,255,255,0.06); color: #e2e8f0; }
 .card ul li:last-child { border-bottom: none; }
 
-/* Culori distincte pentru cele 3 carduri */
 .card-blue { border-top: 3px solid var(--ct-blue); }
 .card-blue h2 { color: var(--ct-blue); }
 .tag-blue { background: rgba(56, 189, 248, 0.18); color: var(--ct-blue); padding: 2px 8px; border-radius: 4px; font-weight: bold; font-size: 0.82rem; margin-right: 6px; }
@@ -155,10 +154,14 @@ footer { text-align: center; padding: 24px; background: rgba(7, 8, 10, 0.92); bo
   <div class="panel">
     <div class="ip-box" id="server-ip">185.156.53.132:26028</div>
     <div class="btns">
-      <button class="btn btn-gold" onclick="copyIP()" id="copy-btn">Copiază IP</button>
+      <button class="btn btn-gold" id="copy-btn" onclick="navigator.clipboard.writeText('185.156.53.132:26028');this.innerText='IP Copiat!';this.style.background='#16a34a';this.style.color='#fff';">Copiază IP</button>
       <a href="steam://connect/185.156.53.132:26028" class="btn btn-ct">Conectare Steam</a>
     </div>
-    <div class="gt-wrap" id="gt-container"></div>
+    <div class="gt-wrap">
+      <a id="gt-link" target="_blank">
+        <img id="gt-img" width="560" height="95" alt="CS.CONSTANTA.RO Banner" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" onload="if(!this.dataset.ok){this.dataset.ok=1;var d='gametracker'+'.com';var p='/server_info/185.156.53.132:26028';document.getElementById('gt-link').href='https://www.'+d+p+'/';this.src='https://cache.'+d+p+'/b_560_95_1.png';}">
+      </a>
+    </div>
   </div>
 </header>
 
@@ -202,50 +205,3 @@ footer { text-align: center; padding: 24px; background: rgba(7, 8, 10, 0.92); bo
 </div>
 
 <footer>&copy; 2026 <span style="color:#38bdf8;">CS.</span>CONSTANTA<span style="color:#f97316;">.RO</span> &bull; Toate drepturile rezervate.</footer>
-
-<script>
-const ipServer = "185.156.53.132:26028";
-const domeniuGT = "gametracker" + ".com";
-const caleGT = "/server_info/" + ipServer;
-
-const gtContainer = document.getElementById("gt-container");
-const gtLink = document.createElement("a");
-gtLink.href = "https://www." + domeniuGT + caleGT + "/";
-gtLink.target = "_blank";
-
-const gtImg = document.createElement("img");
-gtImg.src = "https://cache." + domeniuGT + caleGT + "/b_560_95_1.png";
-  <script>
-const ipServer = "185.156.53.132:26028";
-const domeniuGT = "gametracker" + ".com";
-const caleGT = "/server_info/" + ipServer;
-
-const gtContainer = document.getElementById("gt-container");
-const gtLink = document.createElement("a");
-gtLink.href = "https://www." + domeniuGT + caleGT + "/";
-gtLink.target = "_blank";
-
-const gtImg = document.createElement("img");
-gtImg.src = "https://cache." + domeniuGT + caleGT + "/b_560_95_1.png";
-gtImg.width = 560;
-gtImg.height = 95;
-gtImg.alt = "CS.CONSTANTA.RO Banner";
-
-gtLink.appendChild(gtImg);
-gtContainer.appendChild(gtLink);
-
-function copyIP() {
-  navigator.clipboard.writeText(ipServer).then(() => {
-    const btn = document.getElementById("copy-btn");
-    btn.innerText = "IP Copiat!";
-    btn.style.background = "#16a34a";
-    btn.style.color = "#fff";
-    setTimeout(() => { btn.innerText = "Copiază IP"; btn.style.background = ""; btn.style.color = ""; }, 2500);
-  });
-}
-</script>
-</body>
-</html>
-gtImg.width = 560;
-gtImg.height = 95;
-gtImg.alt = "CS.CONSTANTA.RO Banner";
