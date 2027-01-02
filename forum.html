@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forum Comunitate • CS.CONSTANTA.RO</title>
+    <link rel="icon" type="image/png" href="sigla.png">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(rgba(10, 12, 16, 0.88), rgba(10, 12, 16, 0.95)), url('fundal.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: #f1f1f1;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        header {
+            background: rgba(15, 18, 24, 0.95);
+            border-bottom: 2px solid #f1c40f;
+            padding: 15px 30px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: #fff;
+        }
+        .logo-area img {
+            height: 45px;
+            border-radius: 8px;
+        }
+        .logo-area h1 {
+            font-size: 1.4rem;
+            color: #f1c40f;
+            letter-spacing: 1px;
+        }
+        nav {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: #e0e0e0;
+            text-decoration: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid rgba(241, 196, 15, 0.25);
+            font-weight: 600;
+            transition: 0.25s;
+        }
+        nav a:hover, nav a.active {
+            background: #f1c40f;
+            color: #111;
+        }
+        .container {
+            max-width: 1050px;
+            width: 94%;
+            margin: 30px auto;
+            flex: 1;
+        }
+        .banner-box {
+            background: rgba(20, 24, 32, 0.92);
+            border: 1px solid rgba(241, 196, 15, 0.4);
+            border-radius: 12px;
+            padding: 25px;
+            text-align: center;
+            margin-bottom: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        }
+        .banner-box h2 {
+            color: #f1c40f;
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+        .banner-box p {
+            color: #ccc;
+            font-size: 0.98rem;
+        }
+        .categories-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 15px;
+            margin-bottom: 25px;
+        }
+        .cat-card {
+            background: rgba(22, 27, 36, 0.95);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-left: 4px solid #f1c40f;
+            border-radius: 10px;
+            padding: 16px;
+            text-decoration: none;
+            color: #fff;
+            transition: 0.25s;
+        }
+        .cat-card:hover {
+            transform: translateY(-3px);
+            border-color: #f1c40f;
+            background: rgba(30, 36, 48, 0.98);
+        }
+        .cat-card h3 {
+            color: #f1c40f;
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+        }
+        .cat-card p {
+            color: #bbb;
+            font-size: 0.88rem;
+            line-height: 1.4;
+        }
+        .forum-wrapper {
+            background: rgba(18, 22, 29, 0.95);
+            border: 1px solid rgba(241, 196, 15, 0.35);
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+        }
+        .forum-notice {
+            background: rgba(241, 196, 15, 0.1);
+            border: 1px solid rgba(241, 196, 15, 0.35);
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 20px;
+            font-size: 0.92rem;
+            color: #f9e79f;
+        }
+        footer {
+            text-align: center;
+            padding: 18px;
+            background: rgba(12, 15, 20, 0.95);
+            border-top: 1px solid rgba(255,255,255,0.1);
+            color: #888;
+            font-size: 0.88rem;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo-area">
+        <img src="sigla.png" alt="Logo CS.CONSTANTA.RO">
+        <h1>CS.CONSTANTA.RO</h1>
+    </a>
+    <nav>
+        <a href="index.html">🏠 Acasă</a>
+        <a href="regulament.html">📜 Regulament</a>
+        <a href="forum.html" class="active">💬 Forum</a>
+        <a href="https://github.com" target="_blank">📂 Toate Topicurile</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="banner-box">
+        <h2>💬 FORUMUL COMUNITĂȚII CS.CONSTANTA.RO</h2>
+        <p>Depune cereri de Admin / Slot, cereri Unban, reclamații sau discută cu ceilalți jucători ai serverului!</p>
+    </div>
+
+    <div class="categories-grid">
+        <a href="https://github.com" target="_blank" class="cat-card">
+            <h3>🛡️ Cereri Admin / Slot</h3>
+            <p>Ai minim 15 ore pe server? Deschide un topic nou cu numele tău și vârsta.</p>
+        </a>
+        <a href="https://github.com" target="_blank" class="cat-card">
+            <h3>🔓 Cereri Unban</h3>
+            <p>Ai primit ban pe nedrept? Postează pozele (amx_ss) sau testul Wargods.</p>
+        </a>
+        <a href="https://github.com" target="_blank" class="cat-card">
+            <h3>⚠️ Reclamații Admini / Jucători</h3>
+            <p>Semnalează abuzurile sau jucătorii cu coduri atașând o dovadă (demo/poze).</p>
+        </a>
+        <a href="https://github.com" target="_blank" class="cat-card">
+            <h3>💡 Propuneri & Discuții</h3>
+            <p>Sugerează hărți noi, pluginuri sau idei pentru serverul CS.CONSTANTA.RO.</p>
+        </a>
+    </div>
+
+    <div class="forum-wrapper">
+        <div class="forum-notice">
+            💡 <strong>Cum postezi:</strong> Conectează-te cu contul tău gratuit de GitHub în caseta de mai jos pentru a scrie mesaje, a atașa imagini (poze CS) sau a reacționa la postări!
+        </div>
+
+        <script src="https://giscus.app/client.js"
+                data-repo="csconstanta/csconstanta.github.io"
+                data-repo-id="R_kgDOWpKDsg"
+                data-category="General"
+                data-category-id="DIC_kwDOWpKDss4DO-d4"
+                data-mapping="pathname"
+                data-strict="0"
+                data-reactions-enabled="1"
+                data-emit-metadata="0"
+                data-input-position="bottom"
+                data-theme="noborder_dark"
+                data-lang="ro"
+                crossorigin="anonymous"
+                async>
+        </script>
+    </div>
+</div>
+
+<footer>
+    © 2027 CS.CONSTANTA.RO • Server Classic Old-School 1000 FPS • IP: 185.156.53.132:26028
+</footer>
+
+</body>
+</html>
