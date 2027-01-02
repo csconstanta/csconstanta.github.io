@@ -1,0 +1,11 @@
+models/cslig_cat.mdl
+models/cslig_chicko.mdl
+models/cslig_strip_rouge.mdl
+models/cslig_strip_seins_bleu.mdl
+models/cslig_toilet.mdl
+sound/cslig_DestinationCalabria.wav
+sound/cslig_HereComeTheLight.wav
+sound/cslig_Hide.wav
+sound/cslig_nuages.wav
+sound/cslig_TurnItDown.wav
+sound/cslig_YoureSoHigh.wav
